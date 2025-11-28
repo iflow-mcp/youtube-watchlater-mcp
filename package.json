@@ -1,5 +1,5 @@
 {
-  "name": "youtube-watchlater",
+  "name": "@iflow-mcp/youtube-watchlater-mcp",
   "version": "1.0.0",
   "description": "MCP server for YouTube Watch Later playlist",
   "license": "MIT",
@@ -9,6 +9,9 @@
   },
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "youtube-watchlater-mcp": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && chmod +x build/index.js",
     "start": "node build/index.js"
